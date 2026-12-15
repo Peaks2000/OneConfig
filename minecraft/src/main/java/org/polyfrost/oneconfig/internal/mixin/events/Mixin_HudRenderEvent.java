@@ -41,7 +41,7 @@ public class Mixin_HudRenderEvent {
 
     //~ if >= 26.1 'render' -> 'extractRenderState'
     @Inject(method = "extractRenderState", at = @At("HEAD"))
-    private void beginVanillaFootprint(
+    private void oneconfig$beginVanillaFootprint(
             //? if > 1.8.9 {
             GuiGraphicsExtractor ctx,
             //? if < 26.4
@@ -60,7 +60,7 @@ public class Mixin_HudRenderEvent {
     //~ if >= 26.1 'render' -> 'extractRenderState'
     @Inject(method = "extractRenderState", at = @At("TAIL"))
     //~ if = 1.8.9 '(GuiGraphics ctx, DeltaTracker deltaTracker' -> '(float partialTicks'
-    private void renderHudCallback(
+    private void oneconfig$renderHudCallback(
             //? if > 1.8.9 {
             GuiGraphicsExtractor ctx,
             //? if < 26.4
