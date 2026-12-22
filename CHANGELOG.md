@@ -30,6 +30,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Sliders placed below their title now fill the row
 - Keybind Closes Menu now also applies to Quick Search
 - Controlify 4.0.0 and newer has a working on/off switch on its mod card again, and older versions get their controller back when switched on again
+- API: `PacketEvent.Send` was never posted. It now runs once for every packet the client sends, and cancelling it drops the packet unless the connection depends on it, like keep-alives
 
 ## [1.12.1] - 2026-12-16
 
