@@ -30,6 +30,7 @@ import java.io.InputStream;
 import java.util.List;
 import java.util.Set;
 import org.apache.logging.log4j.LogManager;
+import org.jspecify.annotations.Nullable;
 import org.objectweb.asm.ClassReader;
 import org.objectweb.asm.Opcodes;
 import org.objectweb.asm.tree.ClassNode;
@@ -45,6 +46,7 @@ public class OneConfigMixinInit implements IMixinConfigPlugin {
     }
 
     @Override
+    @Nullable
     public String getRefMapperConfig() {
         return null;
     }
@@ -61,6 +63,7 @@ public class OneConfigMixinInit implements IMixinConfigPlugin {
 
     // Fletching Table registers every other mixin; which FancyStatusBars mixin fits depends on the installed Skyblocker
     @Override
+    @Nullable
     public List<String> getMixins() {
         //? if skyblocker_compat {
         /*Boolean skyblockerSingleton = declaresStaticMethod("de.hysky.skyblocker.skyblock.fancybars.FancyStatusBars", "initStatic");
@@ -74,7 +77,8 @@ public class OneConfigMixinInit implements IMixinConfigPlugin {
     }
 
     //? if skyblocker_compat {
-    /*private static Boolean declaresStaticMethod(String className, String methodName) {
+    /*@Nullable
+    private static Boolean declaresStaticMethod(String className, String methodName) {
         try (InputStream in = OneConfigMixinInit.class.getClassLoader()
                 .getResourceAsStream(className.replace('.', '/') + ".class")) {
             if (in == null) return null;
