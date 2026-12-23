@@ -41,6 +41,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Picking a folder for an empty file option no longer fails on Minecraft 26.2 and older
 - API: `I18nPlatform.getUnformattedText` returns an empty string for null instead of crashing
 - API: a `LegacyHud` now hides when another HUD replaces it
+- API: Canceling a chat message that a `ChatEvent.Send` listener sends no longer cancels the message it is handling too
 
 ## [1.12.1] - 2026-12-17
 
