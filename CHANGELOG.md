@@ -33,6 +33,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Sliders placed below their title now fill the row
 - Keybind Closes Menu now also applies to Quick Search
 - Controlify 4.0.0 and newer has a working on/off switch on its mod card again, and older versions get their controller back when switched on again
+- HUD elements that aren't drawn, like after leaving a world, no longer take clicks from the screen in front of them
 - API: a `LegacyHud` now hides when another HUD replaces it
 
 ## [1.12.1] - 2026-12-16

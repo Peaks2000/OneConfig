@@ -58,6 +58,7 @@ import org.polyfrost.oneconfig.api.event.v1.events.ShutdownEvent;
 //? if = 1.8.9
 //import org.polyfrost.oneconfig.api.event.v1.events.TickEvent;
 import org.polyfrost.oneconfig.api.event.v1.events.WorldEvent;
+import org.polyfrost.oneconfig.api.hud.v1.HudClickInput;
 import org.polyfrost.oneconfig.api.hud.v1.HudManager;
 import org.polyfrost.oneconfig.api.hud.v1.HudViewport;
 import org.polyfrost.oneconfig.api.hud.v1.events.HudEditorToggleEvent;
@@ -267,6 +268,7 @@ public class OneConfig implements ClientModInitializer {
      * Runs the offscreen passes before vanilla extracts the HUD to maintain compatibility with Gnetum
      */
     public static void prepareHud() {
+        HudClickInput.INSTANCE.markDrawn();
         hudSubmitted = false;
         if (GlHost.INSTANCE.unavailableReason() != null) return;
 
